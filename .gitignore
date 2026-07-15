@@ -9,3 +9,4 @@ presets.json
 wake_prompt.txt
 diary/
 
+!wake_prompt.txt
